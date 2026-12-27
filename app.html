@@ -1766,7 +1766,7 @@ As Played - The notes are repeated in the order they are played.">Mode</label>
                 <label for="clock-editor-base" class="tooltip" data-tooltip="The rate of the clock, in terms of 24ppqn pulses.">Base</label>
                 <select id="clock-editor-base"
                   onchange="setConfigU8(2149+8*selectedIcon.index,this.value)">
-                  <script>optionRange(0, 127)</script>
+                  <script>durationOptions(24)</script>
                 </select>
               </div>
               <div>
@@ -2065,7 +2065,7 @@ As Played - The notes are repeated in the order they are played.">Mode</label>
   
   <footer id="footer">
     <span><a href="https://github.com/spgarbet/FH2Edit" id="github-link">Source</a></span>
-    <span>Version 0.5</span>
+    <span>Version 0.6</span>
     <span>©2026 <a href="https://garbett.org">Shawn Garbett</a></span>
     <span>
       <a href="https://www.gnu.org/licenses/gpl-3.0.html"
